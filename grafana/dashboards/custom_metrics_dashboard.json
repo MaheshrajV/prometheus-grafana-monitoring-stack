@@ -1,0 +1,17 @@
+{
+  "title": "Sample App Metrics",
+  "panels": [
+    {
+      "title": "Total /hello Requests",
+      "type": "graph",
+      "targets": [
+        {
+          "expr": "sample_app_requests_total",
+          "legendFormat": "Requests"
+        }
+      ]
+    }
+  ],
+  "schemaVersion": 36,
+  "version": 1
+}
